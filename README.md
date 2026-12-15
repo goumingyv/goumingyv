@@ -1,6 +1,6 @@
 ![goumingyv · 机器人运动控制与具身智能](assets/banner.svg)
 
-<p align="center"><a href="README.en.md">English</a>　·　<a href="projects/control.md">双臂控制</a>　·　<a href="projects/planner.md">动作规划</a>　·　<a href="projects/tactile.md">触觉感知</a>　·　<a href="https://github.com/goumingyv/goumingyv/issues/new">交流</a></p>
+<p align="center"><a href="README.en.md">English</a> · <a href="projects/control.md">控制</a> · <a href="projects/planner.md">规划</a> · <a href="projects/tactile.md">触觉</a> · <a href="https://github.com/goumingyv/goumingyv/issues/new">交流</a></p>
 
 你好，我是 **goumingyv**。我关注机器人运动控制与具身智能，尤其喜欢研究双臂如何协调运动、模型生成的动作如何平滑衔接，以及机器人如何从接触力读懂人的运动意图。
 
@@ -20,7 +20,7 @@
 | --- | --- | --- |
 | **[双臂全身控制与遥操作](projects/control.md)** | **[Piper 机械臂动作规划](projects/planner.md)** | **[外肢体触觉意图预测](projects/tactile.md)** |
 | 让底盘、腰部与双臂分担动作，追踪双手目标。 | 将 VLA 分段动作转成连续轨迹，对照不同平滑方法。 | 利用四片触觉阵列，预测未来 200 毫秒的末端运动。 |
-| `WBC` `QP` `MuJoCo` | `VLA` `B-Spline` `MPC` | `ACT` `CVAE` `PyTorch` |
+| `WBC` `QP` `MuJoCo` | `VLA` `MPC` `SG` | `ACT` `CVAE` `PyTorch` |
 | 仿真与部署，待带动力验收 | 24 段数据离线回放 | 已完成首轮离线训练 |
 
 <sub>点击项目阅读中英文技术笔记。上图均为原理示意，项目说明中列出了验证范围。</sub>
@@ -38,17 +38,24 @@
 ## 技能树 · Technical toolkit
 
 <!-- toolkit -->
-| 方向 | 项目中用到的技术 |
-| --- | --- |
-| 运动学与控制 | `FK / IK` `Weighted IK` `Jacobian` `SE(3)` `Quaternions` `WBC` `QP` `MPC` `Servo Control` |
-| 路径与轨迹规划 | `B-Spline` `Quintic Polynomial` `Time Parameterization` `Jerk Constraints` `RRT-Connect` `Self-Collision Detection` `OSQP` |
-| 具身智能 | `VLA` `Action Chunking` `SG Filter` `EMA` `Imitation Learning` `PyTorch` `Transformer` `CVAE` `ACT` |
-| 触觉与仿真 | `MuJoCo` `URDF` `MJCF` `Contact Modeling` `Gravity Compensation` `Tactile Sensing` `Sensor Fusion` `Intent Prediction` |
-| 视觉与标定 | `OpenCV` `RGB-D` `YOLO` `ArUco` `ChArUco` `Hand–Eye Calibration` `Camera Calibration` `Time Sync` `Latency Analysis` |
-| 遥操作与硬件 | `PICO` `WebXR` `XRoboToolkit` `Hand Retargeting` `Modbus TCP` `Robot SDK` `Grippers` |
-| 编程与计算 | `Python` `NumPy` `SciPy` `Numerical Optimization` `JavaScript` `Bash` `Git` |
-| 系统与部署 | `ROS 2 Jazzy` `rclpy` `TF2` `DDS` `Linux` `Ubuntu` `ARM64` `SSH` `systemd` `Shared Memory` `Automated Testing` |
-| 可视化与网络 | `Three.js` `HTML5` `CSS3` `Canvas` `SVG` `Tk` `Pillow` `Socket` `TLS` `Tailscale` `X11` |
+**运动学与控制**　`FK / IK` `Weighted IK` `Jacobian` `SE(3)` `Quaternions` `WBC` `QP` `MPC` `Servo Control`
+
+**路径与轨迹规划**　`B-Spline` `Quintic Polynomial` `Time Parameterization` `Jerk Constraints` `RRT-Connect` `Self-Collision Detection` `OSQP`
+
+**具身智能**　`VLA` `Action Chunking` `SG Filter` `EMA` `Imitation Learning` `PyTorch` `Transformer` `CVAE` `ACT`
+
+**触觉与仿真**　`MuJoCo` `URDF` `MJCF` `Contact Modeling` `Gravity Compensation` `Tactile Sensing` `Sensor Fusion` `Intent Prediction`
+
+**视觉与标定**　`OpenCV` `RGB-D` `YOLO` `ArUco` `ChArUco` `Hand–Eye Calibration` `Camera Calibration` `Time Sync` `Latency Analysis`
+
+**遥操作与硬件**　`PICO` `WebXR` `XRoboToolkit` `Hand Retargeting` `Modbus TCP` `Robot SDK` `Grippers`
+
+**编程与计算**　`Python` `NumPy` `SciPy` `Numerical Optimization` `JavaScript` `Bash` `Git`
+
+**系统与部署**　`ROS 2 Jazzy` `rclpy` `TF2` `DDS` `Linux` `Ubuntu` `ARM64` `SSH` `systemd` `Shared Memory` `Automated Testing`
+
+**可视化与网络**　`Three.js` `HTML5` `CSS3` `Canvas` `SVG` `Tk` `Pillow` `Socket` `TLS` `Tailscale` `X11`
+
 <!-- /toolkit -->
 
 <details>

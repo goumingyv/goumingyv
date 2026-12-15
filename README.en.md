@@ -36,17 +36,24 @@ Hi, I’m **goumingyv**. I work on robot motion control and embodied AI. I’m p
 
 ## Technical toolkit
 
-| Area | Technologies used in projects |
-| --- | --- |
-| Kinematics & control | `FK / IK` `Weighted IK` `Jacobian` `SE(3)` `Quaternions` `WBC` `QP` `MPC` `Servo Control` |
-| Planning | `B-Spline` `Quintic Polynomial` `Time Parameterization` `Jerk Constraints` `RRT-Connect` `Self-Collision Detection` `OSQP` |
-| Embodied AI | `VLA` `Action Chunking` `SG Filter` `EMA` `Imitation Learning` `PyTorch` `Transformer` `CVAE` `ACT` |
-| Touch & simulation | `MuJoCo` `URDF` `MJCF` `Contact Modeling` `Gravity Compensation` `Tactile Sensing` `Sensor Fusion` `Intent Prediction` |
-| Vision & calibration | `OpenCV` `RGB-D` `YOLO` `ArUco` `ChArUco` `Hand–Eye Calibration` `Camera Calibration` `Time Sync` `Latency Analysis` |
-| Teleoperation | `PICO` `WebXR` `XRoboToolkit` `Hand Retargeting` `Modbus TCP` `Robot SDK` `Grippers` |
-| Programming | `Python` `NumPy` `SciPy` `Numerical Optimization` `JavaScript` `Bash` `Git` |
-| Systems | `ROS 2 Jazzy` `rclpy` `TF2` `DDS` `Linux` `Ubuntu` `ARM64` `SSH` `systemd` `Shared Memory` `Automated Testing` |
-| Graphics & networking | `Three.js` `HTML5` `CSS3` `Canvas` `SVG` `Tk` `Pillow` `Socket` `TLS` `Tailscale` `X11` |
+**Kinematics & control**　`FK / IK` `Weighted IK` `Jacobian` `SE(3)` `Quaternions` `WBC` `QP` `MPC` `Servo Control`
+
+**Planning**　`B-Spline` `Quintic Polynomial` `Time Parameterization` `Jerk Constraints` `RRT-Connect` `Self-Collision Detection` `OSQP`
+
+**Embodied AI**　`VLA` `Action Chunking` `SG Filter` `EMA` `Imitation Learning` `PyTorch` `Transformer` `CVAE` `ACT`
+
+**Touch & simulation**　`MuJoCo` `URDF` `MJCF` `Contact Modeling` `Gravity Compensation` `Tactile Sensing` `Sensor Fusion` `Intent Prediction`
+
+**Vision & calibration**　`OpenCV` `RGB-D` `YOLO` `ArUco` `ChArUco` `Hand–Eye Calibration` `Camera Calibration` `Time Sync` `Latency Analysis`
+
+**Teleoperation**　`PICO` `WebXR` `XRoboToolkit` `Hand Retargeting` `Modbus TCP` `Robot SDK` `Grippers`
+
+**Programming**　`Python` `NumPy` `SciPy` `Numerical Optimization` `JavaScript` `Bash` `Git`
+
+**Systems**　`ROS 2 Jazzy` `rclpy` `TF2` `DDS` `Linux` `Ubuntu` `ARM64` `SSH` `systemd` `Shared Memory` `Automated Testing`
+
+**Graphics & networking**　`Three.js` `HTML5` `CSS3` `Canvas` `SVG` `Tk` `Pillow` `Socket` `TLS` `Tailscale` `X11`
+
 
 <details>
 <summary>Team environments and current studies</summary>
