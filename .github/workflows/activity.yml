@@ -1,0 +1,30 @@
+name: Public activity calendar
+on:
+  schedule:
+    - cron: '27 1 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: activity-calendar
+jobs:
+  render:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          ref: main
+      - name: Render public calendar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python3 scripts/activity.py "$RUNNER_TEMP/activity.svg"
+      - name: Update only the activity branch
+        run: |
+          git fetch origin activity
+          git switch --detach FETCH_HEAD
+          cp "$RUNNER_TEMP/activity.svg" activity.svg
+          git add -- activity.svg
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh activity calendar'
+            git push origin HEAD:refs/heads/activity
+          fi

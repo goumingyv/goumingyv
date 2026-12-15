@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 420 272" width="420" height="272" role="img">
+<title>Coordinated base, torso and arm motion</title>
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#426078" opacity=".27" fill="none"/></pattern>
+ <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#081424"/><stop offset="1" stop-color="#11283c"/></linearGradient>
+ <linearGradient id="t" x2=".4" y2="1"><stop stop-color="#f3ffff"/><stop offset=".45" stop-color="#caddeb"/><stop offset="1" stop-color="#64869f"/></linearGradient>
+ <radialGradient id="g"><stop stop-color="#41fbe3" stop-opacity=".22"/><stop offset="1" stop-color="#2ba399" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="url(#bg)"/><rect width="100%" height="100%" rx="16" fill="url(#grid)"/>
+<g font-family="ui-monospace,DejaVu Sans Mono,monospace" fill="#ebf6ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="24" y="37" fill="#51efcd" font-size="19" letter-spacing="2">01 / WHOLE-BODY IK</text><path d="M85 226H335M210 65V234" stroke="#6387a8" stroke-dasharray="5 8"/>
+<rect x="113" y="198" width="194" height="28" rx="10" fill="#49687f"/>
+<path d="M210 199V109M165 109H255" stroke="url(#t)" stroke-width="26"/>
+<g stroke="#51efcd" stroke-width="3" fill="none"><path d="M168 243h84m-8-7l8 7-8 7m-68-14l-8 7 8 7"/></g><path d="M165 109L95 165L56 196" stroke="#49687f" stroke-width="5" fill="none"/><circle cx="165" cy="109" r="7" stroke="#49687f" stroke-width="4" fill="#0d1a31"/><circle cx="95" cy="165" r="7" stroke="#49687f" stroke-width="4" fill="#0d1a31"/><circle cx="56" cy="196" r="7" stroke="#49687f" stroke-width="4" fill="#0d1a31"/><path d="M165 109L80 123L108 73" stroke="#51efcd" stroke-width="12" fill="none"/><circle cx="165" cy="109" r="11" stroke="#51efcd" stroke-width="4" fill="#0d1a31"/><circle cx="80" cy="123" r="11" stroke="#51efcd" stroke-width="4" fill="#0d1a31"/><circle cx="108" cy="73" r="11" stroke="#51efcd" stroke-width="4" fill="#0d1a31"/><path d="M255 109L325 165L364 196" stroke="#49687f" stroke-width="5" fill="none"/><circle cx="255" cy="109" r="7" stroke="#49687f" stroke-width="4" fill="#0d1a31"/><circle cx="325" cy="165" r="7" stroke="#49687f" stroke-width="4" fill="#0d1a31"/><circle cx="364" cy="196" r="7" stroke="#49687f" stroke-width="4" fill="#0d1a31"/><path d="M255 109L340 123L312 73" stroke="#51efcd" stroke-width="12" fill="none"/><circle cx="255" cy="109" r="11" stroke="#51efcd" stroke-width="4" fill="#0d1a31"/><circle cx="340" cy="123" r="11" stroke="#51efcd" stroke-width="4" fill="#0d1a31"/><circle cx="312" cy="73" r="11" stroke="#51efcd" stroke-width="4" fill="#0d1a31"/>
+</g></svg>

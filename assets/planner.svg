@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 420 272" width="420" height="272" role="img">
+<title>Segmented samples and a smooth reference, schematic</title>
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#426078" opacity=".27" fill="none"/></pattern>
+ <linearGradient id="bg" x2="1" y2=".3"><stop stop-color="#081424"/><stop offset="1" stop-color="#11283c"/></linearGradient>
+ <linearGradient id="t" x2=".4" y2="1"><stop stop-color="#f3ffff"/><stop offset=".45" stop-color="#caddeb"/><stop offset="1" stop-color="#64869f"/></linearGradient>
+ <radialGradient id="g"><stop stop-color="#41fbe3" stop-opacity=".22"/><stop offset="1" stop-color="#2ba399" stop-opacity="0"/></radialGradient>
+</defs>
+<rect width="100%" height="100%" rx="16" fill="url(#bg)"/><rect width="100%" height="100%" rx="16" fill="url(#grid)"/>
+<g font-family="ui-monospace,DejaVu Sans Mono,monospace" fill="#ebf6ff" stroke-linecap="round" stroke-linejoin="round">
+<text x="24" y="37" fill="#89a7ff" font-size="19" letter-spacing="2">02 / ACTION CHUNKS</text><path d="M34 64V223H392" stroke="#577792" fill="none" stroke-width="2"/>
+<path d="M146 64V222M266 64V222" stroke-dasharray="4 6" stroke="#6887aa"/>
+<path d="M36 195L66 189 96 135 126 130M148 93L178 105 208 138 238 151M268 178L298 140 328 110 358 77 388 80" stroke="#ffa565" stroke-width="3" fill="none"/><circle cx="36" cy="195" r="5" fill="#ffbd72"/><circle cx="66" cy="189" r="5" fill="#ffbd72"/><circle cx="96" cy="135" r="5" fill="#ffbd72"/><circle cx="126" cy="130" r="5" fill="#ffbd72"/><circle cx="148" cy="93" r="5" fill="#ffbd72"/><circle cx="178" cy="105" r="5" fill="#ffbd72"/><circle cx="208" cy="138" r="5" fill="#ffbd72"/><circle cx="238" cy="151" r="5" fill="#ffbd72"/><circle cx="268" cy="178" r="5" fill="#ffbd72"/><circle cx="298" cy="140" r="5" fill="#ffbd72"/><circle cx="328" cy="110" r="5" fill="#ffbd72"/><circle cx="358" cy="77" r="5" fill="#ffbd72"/><circle cx="388" cy="80" r="5" fill="#ffbd72"/><path d="M36 195C90 196 93 110 149 110S207 166 253 166S327 75 388 80" stroke="#8eaeff" stroke-width="6" fill="none"/><text x="36" y="252" font-size="17" fill="#ffbd72">samples</text><text x="220" y="252" font-size="17" fill="#89a7ff">smooth path</text>
+</g></svg>
